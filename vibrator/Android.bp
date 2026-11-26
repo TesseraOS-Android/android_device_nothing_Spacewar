@@ -1,5 +1,11 @@
 cc_binary {
     name: "android.hardware.vibrator.service.spacewar",
+    enabled: false,
+    arch: {
+        arm64: {
+            enabled: true,
+        },
+    },
     vendor: true,
     cflags: [
         "-Wall",
