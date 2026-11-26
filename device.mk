@@ -398,3 +398,6 @@ PRODUCT_PACKAGES += \
 # WiFi Display
 PRODUCT_PACKAGES += \
     libwfdaac_vendor
+
+PRODUCT_COPY_FILES += \
+    device/nothing/Spacewar-kernel/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/firmware/tfa98xx.cnt
