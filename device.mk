@@ -401,3 +401,5 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_COPY_FILES += \
     device/nothing/Spacewar-kernel/firmware/tfa98xx.cnt:$(TARGET_COPY_OUT_VENDOR_RAMDISK)/lib/firmware/tfa98xx.cnt
+
+PRODUCT_OTA_ENFORCE_VINTF_KERNEL_REQUIREMENTS := false
