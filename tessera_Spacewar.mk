@@ -3,6 +3,7 @@ TARGET_SUPPORTS_OMX_SERVICE := false
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 $(call inherit-product, device/nothing/Spacewar/device.mk)
+$(call inherit-product-if-exists, vendor/tessera/config/tessera_audio.mk)
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 $(call inherit-product-if-exists, vendor/tessera/config/tessera.mk)
 
