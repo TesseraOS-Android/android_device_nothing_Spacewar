@@ -6,6 +6,7 @@ $(call inherit-product, device/nothing/Spacewar/device.mk)
 $(call inherit-product-if-exists, vendor/tessera/config/tessera_audio.mk)
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 $(call inherit-product-if-exists, vendor/tessera/config/tessera.mk)
+$(call inherit-product-if-exists, vendor/gapps/gapps.mk)
 
 PRODUCT_NAME := tessera_Spacewar
 PRODUCT_DEVICE := Spacewar
